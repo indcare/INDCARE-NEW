@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Indcare Africa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <span class="text-2xl font-extrabold text-[#007bff]">Indcare</span>
+                <span class="text-2xl font-extrabold text-blue-900">Africa</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html" class="text-gray-600 hover:text-blue-900 font-medium transition-colors duration-200">Home</a>
+                <a href="services.html" class="text-gray-600 hover:text-blue-900 font-medium transition-colors duration-200">Services</a>
+                <a href="about.html" class="text-gray-600 hover:text-blue-900 font-medium transition-colors duration-200">About</a>
+                <a href="contact.html" class="text-gray-600 hover:text-blue-900 font-medium transition-colors duration-200">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-2">
+            <a href="index.html" class="block px-6 py-2 text-gray-600 hover:bg-gray-100 transition-colors duration-200">Home</a>
+            <a href="service.html" class="block px-6 py-2 text-gray-600 hover:bg-gray-100 transition-colors duration-200">Services</a>
+            <a href="about.html" class="block px-6 py-2 text-gray-600 hover:bg-gray-100 transition-colors duration-200">About</a>
+            <a href="contact.html" class="block px-6 py-2 text-gray-600 hover:bg-gray-100 transition-colors duration-200">Contact</a>
+        </div>
+    </header>
+
+    <main class="py-20">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-center text-blue-900 mb-6">Our Solutions</h1>
+            <p class="text-lg text-center text-gray-600 mb-12">We provide a wide range of professional engineering and technology services to meet your business goals.</p>
+            
+            <div class="space-y-16">
+                <div class="flex flex-col md:flex-row items-center md:space-x-8">
+                    <div class="md:w-1/2 mb-6 md:mb-0">
+                        <img src="https://placehold.co/600x400/87CEEB/ffffff?text=Industrial+Automation" alt="Industrial Automation" class="rounded-xl shadow-lg">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-2xl font-bold text-blue-900 mb-2">Industrial Automation</h2>
+                        <p class="text-gray-600">Our automation solutions are designed to streamline your operations, reduce manual labor, and significantly increase productivity. We specialize in PLC programming, robotic integration, and custom control systems.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row-reverse items-center md:space-x-reverse md:space-x-8">
+                    <div class="md:w-1/2 mb-6 md:mb-0">
+                        <img src="https://placehold.co/600x400/2a3b4c/ffffff?text=Water+Filtration" alt="Water Filtration" class="rounded-xl shadow-lg">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-2xl font-bold text-blue-900 mb-2">Water Filtration & Treatment</h2>
+                        <p class="text-gray-600">From commercial water kiosks to large-scale industrial water purification plants, our systems ensure clean, safe, and readily available water. We provide end-to-end solutions, from design to installation and maintenance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Indcare Africa. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
